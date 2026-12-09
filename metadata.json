@@ -1,0 +1,6 @@
+{
+  "name": "Infinira Build vs. Buy vs. Infinira TCO Modeler",
+  "description": "Model 12–36 month Total Cost of Ownership, hiring lag, SaaS per-seat bloat, and launch speed across Building In-House, Rigid SaaS, and Infinira's 4–8 week unified systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
